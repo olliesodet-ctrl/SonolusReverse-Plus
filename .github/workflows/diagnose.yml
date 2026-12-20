@@ -1,0 +1,94 @@
+name: Diagnose patched APK
+
+# Compares the original Sonolus APK with the patched ones and publishes a text
+# report on the `diag-report` branch. Runs only when the `diagnose` branch is pushed.
+on:
+  push:
+    branches:
+      - diagnose
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    env:
+      SONOLUS_VERSION: "1.1.5"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: latest
+          cache: npm
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Build Script
+        run: npm run build:nobump
+
+      - name: Set up JDK
+        uses: actions/setup-java@v5
+        with:
+          distribution: 'temurin'
+          java-version: 17
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'build-tools;34.0.0'
+
+      - name: Link Android SDK Build Tools
+        run: |
+          TOOLS_DIR="$ANDROID_HOME/build-tools/34.0.0"
+          sudo ln -sf "$TOOLS_DIR/zipalign" /usr/local/bin/zipalign
+          sudo ln -sf "$TOOLS_DIR/apksigner" /usr/local/bin/apksigner
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version-file: ".python-version"
+
+      - name: Install Python Build dependencies
+        run: pip install -r requirements_build.txt --break-system-packages
+
+      - name: Download Sonolus APK
+        run: wget https://download.sonolus.com/Sonolus_${{ env.SONOLUS_VERSION }}.apk
+
+      - name: Patch APK (plain, like the first release)
+        continue-on-error: true
+        run: fgi -i Sonolus_${{ env.SONOLUS_VERSION }}.apk -t script -l dist/agent.js -o plain.apk
+
+      - name: Patch APK (renamed package)
+        continue-on-error: true
+        env:
+          NEW_PACKAGE: com.sonolusreverse.app
+          NEW_LABEL: SonolusReverse
+        run: python scripts/fgi_rename.py -i Sonolus_${{ env.SONOLUS_VERSION }}.apk -t script -l dist/agent.js -o renamed.apk 2>&1 | tee rename-log.txt
+
+      - name: Build report
+        if: always()
+        run: |
+          bash scripts/diagnose.sh Sonolus_${{ env.SONOLUS_VERSION }}.apk plain.apk renamed.apk report
+          cp rename-log.txt report/ 2>/dev/null || true
+
+      - name: Publish report to the diag-report branch
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          rm -rf /tmp/pub && mkdir /tmp/pub && cp -r report/. /tmp/pub/
+          cd /tmp/pub
+          git init -q -b diag-report
+          git config user.name "diagnose-bot"
+          git config user.email "diagnose-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Diagnostic report for ${{ github.sha }}"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push -f origin diag-report
