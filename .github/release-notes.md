@@ -1,12 +1,11 @@
 ### What's Changed
 
-- Update to latest Sonolus `1.1.4` version
-- Better support for iOS by [@JexOpy](https://github.com/JexOpy)
-- Other improvements...
+- Updated to target the latest Sonolus `1.1.5` version
+- Version bump only: this build has not been tested on 1.1.5 yet, so some features may not work
 
 ### Supported Game Version for this release
 
-- Sonolus 1.1.4 (Android)
+- Sonolus 1.1.5 (Android)
 
 ### Notes
 
