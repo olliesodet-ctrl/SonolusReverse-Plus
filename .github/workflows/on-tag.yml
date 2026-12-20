@@ -65,8 +65,20 @@ jobs:
       - name: Download Sonolus APK
         run: wget https://download.sonolus.com/Sonolus_${{ env.SONOLUS_VERSION }}.apk
 
+      # Patch + give the app its own package name so it installs next to the original Sonolus
       - name: Patch APK
-        run: fgi -i Sonolus_${{ env.SONOLUS_VERSION }}.apk -t script -l dist/agent.js -o dist/SonolusReverse_${{ env.SONOLUS_VERSION }}.apk
+        env:
+          NEW_PACKAGE: com.sonolusreverse.app
+          NEW_LABEL: SonolusReverse
+        run: python scripts/fgi_rename.py -i Sonolus_${{ env.SONOLUS_VERSION }}.apk -t script -l dist/agent.js -o dist/SonolusReverse_${{ env.SONOLUS_VERSION }}.apk
+
+      # Fail the build (so nothing gets published) if the rename didn't work
+      - name: Check package name
+        run: |
+          AAPT2="$ANDROID_HOME/build-tools/34.0.0/aapt2"
+          echo "Original:"; "$AAPT2" dump badging Sonolus_${{ env.SONOLUS_VERSION }}.apk | grep -E "^package:|^application-label:" || true
+          echo "Patched:";  "$AAPT2" dump badging dist/SonolusReverse_${{ env.SONOLUS_VERSION }}.apk | grep -E "^package:|^application-label:" || true
+          "$AAPT2" dump badging dist/SonolusReverse_${{ env.SONOLUS_VERSION }}.apk | grep -q "^package: name='com.sonolusreverse.app'"
 
       # Upload
       - name: Upload Patched APK
