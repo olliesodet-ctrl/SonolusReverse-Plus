@@ -14,15 +14,10 @@ Mostly for developers and me, so I don't forgetting things.
 - [ ] Monet theme on Android
     - very pain with Java, we **CANNOT** use frida-java-bridge, so there's Unity Java API.  
       I only managed to get a main color, so we can generate others using math
-- [ ] Spoof themes and Vip without account (offline)
 - [ ] Fix Theme button
     - Hook action from other settings tab  
       We had this in the past, you can see commits before global refactor
 - [ ] Disable Background picture
-- [ ] UwUify across all Sonolus
-    - We can do this simply hook function related to I18n and UwUify the string  
-      https://github.com/UntitledCharts/uc-sonoserver/blob/734097db2111ddfb2a5c1b3985d6ce7b3e637251/helpers/owoify.py  
-      Licensed under GPL-3.0 tho, so we can take this
 - [ ] Export / Import Sonolus Settings
 - [ ] Export / Import Sonolus Account Info
 - [ ] Alert if speed modified or autofail turned on (use notification popup (like auto-exit TIP))
@@ -34,8 +29,6 @@ Mostly for developers and me, so I don't forgetting things.
 
 - [ ] Set arrow button lower in Settings menu
     - Currently other button hover arrow button
-- [ ] Tests?
-    - We can do interactive tests, but I don't think we need this actually
 
 ### Some day idk
 
@@ -44,5 +37,6 @@ Mostly for developers and me, so I don't forgetting things.
     - And java...
 - [ ] Information about your recent plays on map (by replays)
     - Search your all replays in local database and show information about you best play on certain chart
-- [ ] Auto saving replay - I tried to auto clicking these buttons, but it's game just crashed
-      also some todos by searching `TODO` in project files
+- [ ] Auto saving replay - I tried to auto clicking these buttons, but game just crashes then
+
+also some todos by searching `TODO` in project files

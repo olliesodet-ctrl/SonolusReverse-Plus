@@ -13,12 +13,14 @@ export class FilePicker {
 
     private static readonly MIME_MAP: Record<string, string> = {
         json: "application/json",
-        audio: "audio/*"
+        audio: "audio/*",
+        video: "video/*"
     };
 
     private static readonly UTI_MAP: Record<string, string> = {
         json: "public.json",
-        audio: "public.audio"
+        audio: "public.audio",
+        video: "public.movie"
     };
 
     protected static _class: Il2Cpp.Class | null = null;

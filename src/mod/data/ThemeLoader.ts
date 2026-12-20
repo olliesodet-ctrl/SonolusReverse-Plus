@@ -1,42 +1,84 @@
 import { Path } from "../../engine/native/Path";
 import { Logger } from "../../utils/Logger";
 
-/* 
-redesign loading theme code: DRY
-*/
+export interface CustomThemeColors {
+    MainSurface: string;
+    MainBackground: string;
+    MainBackgroundAltFirst: string;
+    MainBackgroundAltSecond: string;
+
+    MainSuccess: string;
+    MainWarning: string;
+
+    TextNormal: string;
+    TextDisabled: string;
+
+    ButtonNormal: string;
+    ButtonHighlighted: string;
+    ButtonPressed: string;
+    ButtonDisabled: string;
+}
 
 export interface CustomThemeData {
     Id: string;
     Title: string;
     /** HEX color codes */
-    Colors: {
-        MainSurface: string;
-        MainBackground: string;
-        MainBackgroundAltFirst: string;
-        MainBackgroundAltSecond: string;
-
-        MainSuccess: string;
-        MainWarning: string;
-
-        TextNormal: string;
-        TextDisabled: string;
-
-        ButtonNormal: string;
-        ButtonHighlighted: string;
-        ButtonPressed: string;
-        ButtonDisabled: string;
-    };
-    ImagesUrl: {
-        Thumbnail: string;
-        Background: string;
-    };
+    Colors: CustomThemeColors;
 }
+
+const REQUIRED_COLOR_KEYS: readonly (keyof CustomThemeColors)[] = [
+    "MainSurface",
+    "MainBackground",
+    "MainBackgroundAltFirst",
+    "MainBackgroundAltSecond",
+    "MainSuccess",
+    "MainWarning",
+    "TextNormal",
+    "TextDisabled",
+    "ButtonNormal",
+    "ButtonHighlighted",
+    "ButtonPressed",
+    "ButtonDisabled"
+];
 
 export class ThemeLoader {
     // fileName: string
     private static _loadedThemes: Map<string, CustomThemeData> = new Map();
 
     static readonly CUSTOM_THEME_NAME_PREFIX = "sr_custom_";
+
+    private static parseTheme(raw: unknown): CustomThemeData {
+        if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
+            throw new Error("Theme JSON must be an object");
+        }
+
+        const obj = raw as Record<string, unknown>;
+        if (typeof obj.Id !== "string" || obj.Id.trim().length === 0) {
+            throw new Error("Theme Id must be a non-empty string");
+        }
+        if (typeof obj.Title !== "string" || obj.Title.trim().length === 0) {
+            throw new Error("Theme Title must be a non-empty string");
+        }
+        if (!obj.Colors || typeof obj.Colors !== "object" || Array.isArray(obj.Colors)) {
+            throw new Error("Theme Colors must be an object");
+        }
+
+        const rawColors = obj.Colors as Record<string, unknown>;
+        const colors = {} as CustomThemeColors;
+        for (const key of REQUIRED_COLOR_KEYS) {
+            const val = rawColors[key];
+            if (typeof val !== "string" || val.trim().length === 0) {
+                throw new Error(`Theme Colors.${key} must be a non-empty HEX color string`);
+            }
+            colors[key] = val.trim();
+        }
+
+        return {
+            Id: `${this.CUSTOM_THEME_NAME_PREFIX}${obj.Id.trim()}`,
+            Title: obj.Title.trim(),
+            Colors: colors
+        };
+    }
 
     static load(): void {
         const path = Path.customThemesPath;
@@ -48,9 +90,7 @@ export class ThemeLoader {
             try {
                 Logger.debug(`[Themes::load] Loading custom theme ${filePath.split("/").at(-1)}`);
 
-                const theme = JSON.parse(File.readAllText(filePath)) as CustomThemeData;
-                theme.Id = `sr_custom_${theme.Id}`;
-
+                const theme = this.parseTheme(JSON.parse(File.readAllText(filePath)));
                 const fileName = Path.getFileNameFromPath(filePath);
                 this._loadedThemes.set(fileName, theme);
             } catch (error) {
@@ -72,8 +112,7 @@ export class ThemeLoader {
      */
     static importTheme(filePath: string): number {
         try {
-            const theme = JSON.parse(File.readAllText(filePath)) as CustomThemeData;
-            theme.Id = `sr_custom_${theme.Id}`;
+            const theme = this.parseTheme(JSON.parse(File.readAllText(filePath)));
             const fileName = Path.getFileNameFromPath(filePath);
 
             for (const [key, val] of this.loadedThemes) {

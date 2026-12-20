@@ -4,6 +4,9 @@ on:
   push:
     tags:
       - "v*"
+  # "Run workflow" button on the Actions tab: builds the APK as a private download
+  # (workflow artifact) without publishing a public release
+  workflow_dispatch:
 
 jobs:
   build: 
@@ -80,10 +83,19 @@ jobs:
           echo "Patched:";  "$AAPT2" dump badging dist/SonolusReverse_${{ env.SONOLUS_VERSION }}.apk | grep -E "^package:|^application-label:" || true
           "$AAPT2" dump badging dist/SonolusReverse_${{ env.SONOLUS_VERSION }}.apk | grep -q "^package: name='com.sonolusreverse.app'"
 
-      # Upload
+      # Private download: only people with access to the repo can get this
+      - name: Save APK as a private build artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: SonolusReverse_${{ env.SONOLUS_VERSION }}
+          path: dist/SonolusReverse_${{ env.SONOLUS_VERSION }}.apk
+          retention-days: 14
+
+      # Public release (only when started by pushing a v* tag)
       - name: Upload Patched APK
+        if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v3
-        with: 
+        with:
           tag_name: ${{ github.ref_name }}
           files: "dist/SonolusReverse_${{ env.SONOLUS_VERSION }}.apk"
           body_path: ".github/release-notes.md"

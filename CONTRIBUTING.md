@@ -173,10 +173,8 @@ These scripts build the agent into `./dist/agent.js` using Webpack:
 ```
 SonolusReverse/
 ├── .github                             # Github CI/CD workflows
-│   ├── workflows
-│   │   ├── on-commit.yml               # Triggered on push/PR: Builds script
-│   │   └── on-tag.yml                  # Triggered on tag: Builds APK and pushes release
-│   └── release-notes.md
+│   └── workflows
+│       └── on-commit.yml               # Triggered on push/PR: Builds script
 │
 ├── assets                              # Images for README.md
 │
@@ -203,8 +201,8 @@ SonolusReverse/
 │   │   │   │   └── vi.json
 │   │   │   └── I18n.ts
 │   │   ├── ui                          # Mod UI
-│   │   │   ├── Section.ts              # Custom Sections in Settings
-│   │   │   └── SectionUtils.ts
+│   │   │   ├── fields
+│   │   │   └── Section.ts              # Custom Sections in Settings
 │   │   └── utils                       # Helper functions for mod
 │   │
 │   ├── sonolus                         # Sonolus logic

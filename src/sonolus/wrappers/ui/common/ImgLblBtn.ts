@@ -40,8 +40,8 @@ export class ImgLblBtn extends CompositeWidget {
         return this;
     }
 
-    enabled(enabled: boolean): this {
-        this.method<void>("SetEnabled", 1).invoke(Dep.opImplicit(enabled));
+    enabled(enabled: Dep<boolean> | boolean): this {
+        this.method<void>("SetEnabled", 1).invoke(typeof enabled === "boolean" ? Dep.opImplicit(enabled) : enabled);
         return this;
     }
 

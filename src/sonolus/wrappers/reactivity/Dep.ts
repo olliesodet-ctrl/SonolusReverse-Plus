@@ -35,10 +35,11 @@ export class Dep<T> extends DepBase {
         super(handle);
     }
 
-    /** `Dep<T>.op_Implicit(T)` - overloaded for Texture2D / string / boolean / generic */
+    /** `Dep<T>.op_Implicit(T)` - overloaded for Texture2D / string / boolean / number / generic */
     static opImplicit(value: Texture2D): Dep<Texture2D>;
     static opImplicit(value: string): Dep<Il2Cpp.String>;
     static opImplicit(value: boolean): Dep<boolean>;
+    static opImplicit(value: number): Dep<number>;
     static opImplicit<T>(value: Il2Cpp.Object, klass: Il2Cpp.Class): Dep<T>;
     static opImplicit(value: unknown, klass?: Il2Cpp.Class): Dep<unknown> {
         let obj: Il2Cpp.Object;
@@ -54,6 +55,10 @@ export class Dep<T> extends DepBase {
         switch (typeof value) {
             case "boolean": {
                 obj = this.class.inflate(System.Boolean).method<Il2Cpp.Object>("op_Implicit", 1).overload(System.Boolean).invoke(value);
+                break;
+            }
+            case "number": {
+                obj = this.class.inflate(System.Single).method<Il2Cpp.Object>("op_Implicit", 1).overload(System.Single).invoke(value);
                 break;
             }
             case "string": {

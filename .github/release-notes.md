@@ -1,7 +1,9 @@
 ### What's Changed
 
 - Targets Sonolus `1.1.5`
+- Adds the **Video Background** feature (play a custom video behind gameplay)
 - Installs as a separate app (package `com.sonolusreverse.app`, named "SonolusReverse"), so it no longer replaces the original Sonolus
+- The VIP and themes unlock was removed by the project author in this version
 
 ### Supported Game Version for this release
 
@@ -11,7 +13,6 @@
 
 - Use at your own risk.
 - See the project README for details
-- The mod itself was written for Sonolus 1.1.4, so some mod features may not work on 1.1.5.
 - Because this is a separate app, it has its own login and local data. Log in again after installing.
 
 ### How to Install
