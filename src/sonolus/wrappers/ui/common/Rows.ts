@@ -1,9 +1,9 @@
 import { AssemblyHelper } from "../../../../engine/AssemblyHelper";
 import { NativeWidget } from "../NativeWidget";
 import { Widget } from "../Widget";
-import { WidgetUtils } from "../WidgetUtils";
+import { Alignment, WidgetUtils } from "../WidgetUtils";
 
-/** `Sonolus.UI.Common.Rows` - Rows layout for Section (extends NativeWidget) */
+/** `Sonolus.UI.Common.Rows` - vertical stack layout (extends NativeWidget) */
 export class Rows extends NativeWidget {
     protected static override _class: Il2Cpp.Class | null = null;
 
@@ -15,12 +15,22 @@ export class Rows extends NativeWidget {
         return this._new<Rows>();
     }
 
+    main(alignment: Alignment): this {
+        this.method<void>("SetMain", 1).invoke(alignment);
+        return this;
+    }
+
+    cross(alignment: Alignment): this {
+        this.method<void>("SetCross", 1).invoke(alignment);
+        return this;
+    }
+
     gap(gap: number): this {
         this.method<void>("SetGap", 1).invoke(gap);
         return this;
     }
 
     children(children: Widget[]): this {
-        return WidgetUtils.children(this, children) as this;
+        return WidgetUtils.children(this, children);
     }
 }

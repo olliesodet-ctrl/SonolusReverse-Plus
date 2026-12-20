@@ -3,6 +3,7 @@
 export class System {
     private static _string: Il2Cpp.Class;
     private static _boolean: Il2Cpp.Class;
+    private static _single: Il2Cpp.Class;
     private static _action: Il2Cpp.Class;
     private static _action1: Il2Cpp.Class;
     private static _func1: Il2Cpp.Class;
@@ -12,6 +13,9 @@ export class System {
     }
     static get Boolean(): Il2Cpp.Class {
         return (this._boolean ??= Il2Cpp.corlib.class("System.Boolean"));
+    }
+    static get Single(): Il2Cpp.Class {
+        return (this._single ??= Il2Cpp.corlib.class("System.Single"));
     }
     static get Action(): Il2Cpp.Class {
         return (this._action ??= Il2Cpp.corlib.class("System.Action"));

@@ -1,4 +1,5 @@
 import { AssemblyHelper } from "../../engine/AssemblyHelper";
+import { VideoBackgroundDetails } from "../../mod/features/VideoBackgroundDetails";
 import { CustomSectionMod } from "../../mod/ui/Section";
 import { Logger } from "../../utils/Logger";
 import { RouteSection } from "../wrappers/routing/RouteSection";
@@ -26,8 +27,11 @@ export class SectionsHook {
         const route = this;
         SectionsHook._router = route.method<Il2Cpp.Object>("get_Router", 0).invoke();
 
-        // If this is not Settings Route return original sections
-        if (route.class !== SectionsHook._settingsRoute) return this.method<Il2Cpp.Object>("Sections", 1).invoke(sections);
+        // If this is not Settings Route, let VideoBackgroundDetails handle details routes or return original sections
+        if (!route.class.equals(SectionsHook._settingsRoute)) {
+            const modified = VideoBackgroundDetails.transformDetailsSections(route, sections, SectionsHook._router, SectionsHook._routeSection);
+            return this.method<Il2Cpp.Object>("Sections", 1).invoke(modified ?? sections);
+        }
 
         const newSection: RouteSection = CustomSectionMod.buildCustomSection();
 

@@ -2,13 +2,9 @@
     "ui": {
         "title": "SonolusReverse v{0}",
         "title_dev": "SonolusReverse v{0} (build {1}) - {2} ({3})",
-        "spoof": {
-            "title": "VIP and Themes Spoof",
-            "description": "Client-side spoof of VIP and owned themes. You need to re-open settings to update owned Themes and VIP."
-        },
         "version_check": {
             "title": "Disable App Version check",
-            "description": "Disables client compatibility check when connecting in custom servers"
+            "description": "Disables the client compatibility check when connecting to custom servers.\n\nMay cause unexpected behaviour, such as preventing replay uploads to custom servers."
         },
         "theme": {
             "title": "Theme",
@@ -30,6 +26,58 @@
             "popup": {
                 "success": "BGM loaded successfully!",
                 "reset": "Restored UI BGM to default!"
+            }
+        },
+        "uwuify": {
+            "title": "UwUify",
+            "description": "Choose UwUification level.\n\nPorted from Untitled charts, may cause some unexpected behaviour",
+            "options": {
+                "off": "Off",
+                "owo": "Slightly",
+                "uwu": "A lot",
+                "uvu": "Extreme",
+                "max": "Maximum"
+            }
+        },
+        "video_bg": {
+            "library": {
+                "title": "Video Background",
+                "description": "Manage playlists and levels with assigned video backgrounds.\n\nCurrent folder: {0}",
+                "summary": "{0} Playlists • {1} Levels",
+                "open_button": "Open",
+                "refresh_button": "Refresh",
+                "popup_refreshed": "Refreshed Video Background library: {0} video(s) found.",
+                "playlists": "Playlists",
+                "levels": "Levels",
+                "playlists_title": "Playlists",
+                "levels_title": "Levels",
+                "empty_playlists": "No playlists have a Video Background assigned yet.",
+                "empty_levels": "No levels have a Video Background assigned yet.",
+                "item_id": "ID: {0}",
+                "item_server": "Server: {0}",
+                "server_local": "Local",
+                "level_count": "{0} levels",
+                "delete_button": "Delete"
+            },
+            "item": {
+                "section_title": "Video Background",
+                "title": "Video Background",
+                "description": "Select a video file to play as the background during gameplay and replay.\n\nID: {0}",
+                "description_playlist": "Assign a video to share across all levels in this playlist.\nNOTE: this action may cause some issues in levels.\n\nID: {0}",
+                "none": "None",
+                "from_playlist": "{0} (Playlist)",
+                "import_button": "Select",
+                "popup_success": "Video Background assigned successfully!",
+                "popup_error": "Failed to import video file. Supported formats: MP4, WebM, MKV, MOV.",
+                "popup_reset": "Video Background removed.",
+                "fit_title": "Display Mode",
+                "fit_description": "Choose how the video is displayed: Original Aspect keeps the full frame, Fullscreen scales to fill the entire screen.",
+                "fit_options": {
+                    "contain": "Original Aspect",
+                    "cover": "Fullscreen"
+                },
+                "offset_title": "Start Offset",
+                "offset_description": "Adjust the video start time when out of sync with the song. Increase if the video is too late, and decrease if the video is too early."
             }
         },
         "about": {

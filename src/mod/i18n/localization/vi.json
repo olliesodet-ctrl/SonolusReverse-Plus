@@ -2,13 +2,9 @@
     "ui": {
         "title": "SonolusReverse v{0}",
         "title_dev": "SonolusReverse v{0} - {1} ({2})",
-        "spoof": {
-            "title": "Giả mạo VIP và Chủ đề",
-            "description": "Giả mạo VIP và Chủ đề phía máy khách. Bạn cần mở lại cài đặt để cập nhật Chủ đề và VIP."
-        },
         "version_check": {
             "title": "Tắt tính năng kiểm tra phiên bản (trong Server)",
-            "description": "Vô hiệu hóa khả năng tương thích Server."
+            "description": "Vô hiệu hóa kiểm tra tính tương thích của ứng dụng khi kết nối với máy chủ tùy chỉnh.\n\nCó thể gây ra hành vi không mong muốn, chẳng hạn như không thể gửi replay lên máy chủ tùy chỉnh."
         },
         "theme": {
             "title": "Chủ đề tùy chỉnh",
@@ -22,6 +18,17 @@
                 "ok": "OK"
             }
         },
+        "uwuify": {
+            "title": "UwUify",
+            "description": "Chọn mức độ UwU hóa.\n\nĐược chuyển từ Untitled Charts, có thể gây ra một số hành vi không mong muốn.",
+            "options": {
+                "off": "Tắt",
+                "owo": "Nhẹ",
+                "uwu": "Nhiều",
+                "uvu": "Cực mạnh",
+                "max": "Tối đa"
+            }
+        },
         "bgm": {
             "title": "Nhạc nền giao diện tùy chỉnh",
             "description": "Thay đổi Nhạc nền giao diện ở menu.",
@@ -30,6 +37,47 @@
             "popup": {
                 "success": "Đã nạp nhạc nền giao diện thành công!",
                 "reset": "Đã khôi phục nhạc nền giao diện về mặc định!"
+            }
+        },
+        "video_bg": {
+            "library": {
+                "title": "Nền Video",
+                "description": "Quản lý danh sách phát và màn chơi đã gắn nền video.\n\nThư mục hiện tại: {0}",
+                "summary": "{0} Danh sách phát • {1} Màn chơi",
+                "open_button": "Mở",
+                "refresh_button": "Làm mới",
+                "popup_refreshed": "Đã làm mới thư viện Nền Video: tìm thấy {0} Video.",
+                "playlists": "Danh sách phát",
+                "levels": "Màn chơi",
+                "playlists_title": "Danh sách phát",
+                "levels_title": "Màn chơi",
+                "empty_playlists": "Chưa có danh sách phát nào được gắn Nền Video.",
+                "empty_levels": "Chưa có màn chơi nào được gắn Nền Video.",
+                "item_id": "ID: {0}",
+                "item_server": "Server: {0}",
+                "server_local": "Cục bộ",
+                "level_count": "{0} màn chơi",
+                "delete_button": "Xóa"
+            },
+            "item": {
+                "section_title": "Nền Video",
+                "title": "Nền Video",
+                "description": "Chọn tệp video để phát làm nền khi chơi và xem lại.\n\nID: {0}",
+                "description_playlist": "Gắn một video để dùng chung cho tất cả màn chơi trong danh sách phát này.\nLƯU Ý, hành động này có thể gây ra một số lỗi trong màn chơi. \n\nID: {0}",
+                "none": "Không có",
+                "from_playlist": "{0} (Danh sách phát)",
+                "import_button": "Chọn",
+                "popup_success": "Đã gắn Nền Video thành công!",
+                "popup_error": "Không thể nhập tệp video. Định dạng chỉ hỗ trợ: MP4, WebM, MKV, MOV.",
+                "popup_reset": "Đã xóa Nền Video.",
+                "fit_title": "Chế độ hiển thị",
+                "fit_description": "Chọn cách hiển thị video: Tỉ lệ gốc giữ trọn khung hình, Toàn màn hình để phóng tràn kín màn hình.",
+                "fit_options": {
+                    "contain": "Tỉ lệ gốc",
+                    "cover": "Toàn màn hình"
+                },
+                "offset_title": "Mốc thời gian bắt đầu",
+                "offset_description": "Điều chỉnh thời điểm bắt đầu video của bài hát khi bị lệch mốc thời gian. Tăng lên nếu video đến quá muộn và giảm nếu video đến quá sớm."
             }
         },
         "about": {
