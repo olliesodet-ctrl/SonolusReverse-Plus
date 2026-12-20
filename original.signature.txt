@@ -1,0 +1,4 @@
+Signer #1 certificate DN: C=MO, ST=Macau, L=Macau, O=FosFenes, OU=Software, CN=FosFenes
+Signer #1 certificate SHA-256 digest: b63ce245432ba46ac4c2c406b5a5b78755dbe495f93f11a0a994a25ecc1eb803
+Signer #1 certificate SHA-1 digest: 6776c3c0481f2b39d270ea3c40ccb63af36ffbfc
+Signer #1 certificate MD5 digest: 115a6487e9da81cedbf563619d4862d2

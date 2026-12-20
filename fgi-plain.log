@@ -1,0 +1,70 @@
+0s - D: Requesting https://api.github.com/repos/frida/frida/releases/latest...
+0s - D: Starting new HTTPS connection (1): api.github.com:443
+0s - D: https://api.github.com:443 "GET /repos/frida/frida/releases/latest HTTP/1.1" 200 None
+0s - D: Latest release tag for https://api.github.com/repos/frida/frida/releases/latest: 17.32.1
+0s - I: Downloading frida-gadget (v17.32.1)...
+0s - D: Requesting https://api.github.com/repos/frida/frida/releases/tags/17.32.1...
+0s - D: Starting new HTTPS connection (1): api.github.com:443
+0s - D: https://api.github.com:443 "GET /repos/frida/frida/releases/tags/17.32.1 HTTP/1.1" 200 None
+0s - I: Downloading arm frida-gadget...
+0s - D: Requesting https://github.com/frida/frida/releases/download/17.32.1/frida-gadget-17.32.1-android-arm.so.xz...
+0s - D: Starting new HTTPS connection (1): github.com:443
+0s - D: https://github.com:443 "GET /frida/frida/releases/download/17.32.1/frida-gadget-17.32.1-android-arm.so.xz HTTP/1.1" 302 0
+0s - D: Starting new HTTPS connection (1): release-assets.githubusercontent.com:443
+1s - D: https://release-assets.githubusercontent.com:443 "GET /github-production-release-asset/9405122/5316694c-a4d8-4300-9229-d5424c7e7330?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A51%3A28Z&rscd=attachment%3B+filename%3Dfrida-gadget-17.32.1-android-arm.so.xz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A50%3A39Z&ske=2026-12-20T23%3A51%3A28Z&sks=b&skv=2018-11-09&sig=UlitAPtAbizcjD1O0UpEkJVjE%2B%2B404qxEydQZ5VY8YM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzcwMiwibmJmIjoxNzk3ODA3NDAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hQmNISU0TaoeNx_GnRBdJHR40efi0wbhScF1lpFbKsE&response-content-disposition=attachment%3B%20filename%3Dfrida-gadget-17.32.1-android-arm.so.xz&response-content-type=application%2Foctet-stream HTTP/1.1" 200 7964984
+1s - I: Downloading arm64 frida-gadget...
+1s - D: Requesting https://github.com/frida/frida/releases/download/17.32.1/frida-gadget-17.32.1-android-arm64.so.xz...
+1s - D: Starting new HTTPS connection (1): github.com:443
+1s - D: https://github.com:443 "GET /frida/frida/releases/download/17.32.1/frida-gadget-17.32.1-android-arm64.so.xz HTTP/1.1" 302 0
+1s - D: Starting new HTTPS connection (1): release-assets.githubusercontent.com:443
+1s - D: https://release-assets.githubusercontent.com:443 "GET /github-production-release-asset/9405122/a985b982-d840-42f5-8668-ddec16635e29?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A55%3A41Z&rscd=attachment%3B+filename%3Dfrida-gadget-17.32.1-android-arm64.so.xz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A55%3A01Z&ske=2026-12-20T23%3A55%3A41Z&sks=b&skv=2018-11-09&sig=PFa6VodjBJVzORkc2gCyn6ulCVS8QghWJQnviXThPFw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzcwMywibmJmIjoxNzk3ODA3NDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3AMAvSGVuA8_twTWhjo_7O3UCIFkNf2lMvkAxXkXTPg&response-content-disposition=attachment%3B%20filename%3Dfrida-gadget-17.32.1-android-arm64.so.xz&response-content-type=application%2Foctet-stream HTTP/1.1" 200 10157296
+2s - I: Downloading x86 frida-gadget...
+2s - D: Requesting https://github.com/frida/frida/releases/download/17.32.1/frida-gadget-17.32.1-android-x86.so.xz...
+2s - D: Starting new HTTPS connection (1): github.com:443
+2s - D: https://github.com:443 "GET /frida/frida/releases/download/17.32.1/frida-gadget-17.32.1-android-x86.so.xz HTTP/1.1" 302 0
+2s - D: Starting new HTTPS connection (1): release-assets.githubusercontent.com:443
+2s - D: https://release-assets.githubusercontent.com:443 "GET /github-production-release-asset/9405122/5cda8b5f-4422-445c-8336-9830166b37d7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A39%3A36Z&rscd=attachment%3B+filename%3Dfrida-gadget-17.32.1-android-x86.so.xz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A39%3A16Z&ske=2026-12-20T23%3A39%3A36Z&sks=b&skv=2018-11-09&sig=wtGwdu7YNBmRJtv54Xz1pzlovZhzUTL%2BDOdslw3T3d4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwOTIwMywibmJmIjoxNzk3ODA3NDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.c-zO_SkyLfJprUcWdJljV0pLDVCtVyPU2BLKAZa-_bg&response-content-disposition=attachment%3B%20filename%3Dfrida-gadget-17.32.1-android-x86.so.xz&response-content-type=application%2Foctet-stream HTTP/1.1" 200 11152704
+3s - I: Downloading x86_64 frida-gadget...
+3s - D: Requesting https://github.com/frida/frida/releases/download/17.32.1/frida-gadget-17.32.1-android-x86_64.so.xz...
+3s - D: Starting new HTTPS connection (1): github.com:443
+3s - D: https://github.com:443 "GET /frida/frida/releases/download/17.32.1/frida-gadget-17.32.1-android-x86_64.so.xz HTTP/1.1" 302 0
+3s - D: Starting new HTTPS connection (1): release-assets.githubusercontent.com:443
+3s - D: https://release-assets.githubusercontent.com:443 "GET /github-production-release-asset/9405122/607a681a-901a-437f-b23d-bc1fb7054060?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A49%3A50Z&rscd=attachment%3B+filename%3Dfrida-gadget-17.32.1-android-x86_64.so.xz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A32Z&ske=2026-12-20T23%3A49%3A50Z&sks=b&skv=2018-11-09&sig=p5Rh%2BclTqautmKMVkp276CPdd2UTgd%2B0X27tvK0MgJk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzcwNCwibmJmIjoxNzk3ODA3NDA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M8-9HLlTlUfqPsRiySx9GX6zYsQWSsH_OKmRK2ziaC4&response-content-disposition=attachment%3B%20filename%3Dfrida-gadget-17.32.1-android-x86_64.so.xz&response-content-type=application%2Foctet-stream HTTP/1.1" 200 10326684
+3s - D: Requesting https://api.github.com/repos/REAndroid/APKEditor/releases/latest...
+3s - D: Starting new HTTPS connection (1): api.github.com:443
+3s - D: https://api.github.com:443 "GET /repos/REAndroid/APKEditor/releases/latest HTTP/1.1" 200 1029
+3s - D: Latest release tag for https://api.github.com/repos/REAndroid/APKEditor/releases/latest: V1.4.9
+3s - I: Downloading APKEditor...
+3s - D: Requesting https://api.github.com/repos/REAndroid/APKEditor/releases/tags/V1.4.9...
+3s - D: Starting new HTTPS connection (1): api.github.com:443
+4s - D: https://api.github.com:443 "GET /repos/REAndroid/APKEditor/releases/tags/V1.4.9 HTTP/1.1" 200 1029
+4s - D: Requesting https://github.com/REAndroid/APKEditor/releases/download/V1.4.9/APKEditor-1.4.9.jar...
+4s - D: Starting new HTTPS connection (1): github.com:443
+4s - D: https://github.com:443 "GET /REAndroid/APKEditor/releases/download/V1.4.9/APKEditor-1.4.9.jar HTTP/1.1" 302 0
+4s - D: Starting new HTTPS connection (1): release-assets.githubusercontent.com:443
+4s - D: https://release-assets.githubusercontent.com:443 "GET /github-production-release-asset/576398953/c64f423b-578f-44d0-9c3c-d016189acc1e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A49%3A35Z&rscd=attachment%3B+filename%3DAPKEditor-1.4.9.jar&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A19Z&ske=2026-12-20T23%3A49%3A35Z&sks=b&skv=2018-11-09&sig=uPK6bqLMjL4XBoiFzG4gAfldFaWK6AF%2F8bIz%2FKE%2FwvE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzcwNSwibmJmIjoxNzk3ODA3NDA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MTD_OFzuj-MpW-1dO8FDvQoiStf61VMKhAtOT9e079c&response-content-disposition=attachment%3B%20filename%3DAPKEditor-1.4.9.jar&response-content-type=application%2Foctet-stream HTTP/1.1" 200 7733037
+4s - D: Using loader: <class 'fgi.loaders.apk.APKLoader'>
+4s - I: Decoding APK to /tmp/NnKStQIqoOnN...
+4s - D: Running ['java', '-jar', PosixPath('/home/runner/.fgi/apkeditor.jar'), 'd', '-i', PosixPath('Sonolus_1.1.5.apk'), '-o', PosixPath('/tmp/NnKStQIqoOnN')]
+33s - D: Running ['java', '-jar', PosixPath('/home/runner/.fgi/apkeditor.jar'), 'info', '-i', PosixPath('Sonolus_1.1.5.apk'), '-activities']
+33s - I: Looking for SonolusActivity.smali...
+33s - I: Found at /tmp/NnKStQIqoOnN/smali/classes2/com/fosfenes/sonolus/SonolusActivity.smali
+33s - I: Injecting loadLibrary("frida")
+33s - D: <init> is present in entry activity
+33s - D: Using architectures from APK: arm, arm64
+33s - I: Copying arm frida-gadget
+33s - I: Copying arm64 frida-gadget
+33s - D: Copying arm config
+33s - D: Copying arm64 config
+33s - D: Copying libscript.so / arm
+33s - D: Copying libscript.so / arm64
+33s - I: Building APK...
+33s - D: Running ['java', '-jar', PosixPath('/home/runner/.fgi/apkeditor.jar'), 'b', '-i', PosixPath('/tmp/NnKStQIqoOnN'), '-o', PosixPath('/tmp/Sonolus_1.1.5.apk-built')]
+66s - I: Zipaligning APK...
+66s - D: Running ['zipalign', '-p', '4', PosixPath('/tmp/Sonolus_1.1.5.apk-built'), PosixPath('/tmp/Sonolus_1.1.5.apk-zipaligned')]
+66s - D: Generating key...
+66s - D: Running ['keytool', '-genkey', '-v', '-keystore', PosixPath('/home/runner/.fgi/debug.keystore'), '-storepass', 'android', '-alias', 'androiddebugkey', '-keypass', 'android', '-keyalg', 'RSA', '-keysize', '2048', '-validity', '10000', '-dname', 'C=US, O=Android, CN=Android Debug']
+67s - I: Signing APK...
+67s - D: Running ['apksigner', 'sign', '--ks', PosixPath('/home/runner/.fgi/debug.keystore'), '--ks-pass', 'pass:android', '--ks-key-alias', 'androiddebugkey', PosixPath('/tmp/Sonolus_1.1.5.apk-signed')]
+74s - I: APK is ready at dist/plain.apk
+exit code: 0

@@ -1,0 +1,39 @@
+0s - D: Requesting https://api.github.com/repos/frida/frida/releases/latest...
+0s - D: Starting new HTTPS connection (1): api.github.com:443
+0s - D: https://api.github.com:443 "GET /repos/frida/frida/releases/latest HTTP/1.1" 200 None
+0s - D: Latest release tag for https://api.github.com/repos/frida/frida/releases/latest: 17.32.1
+0s - D: Requesting https://api.github.com/repos/REAndroid/APKEditor/releases/latest...
+0s - D: Starting new HTTPS connection (1): api.github.com:443
+0s - D: https://api.github.com:443 "GET /repos/REAndroid/APKEditor/releases/latest HTTP/1.1" 200 1029
+0s - D: Latest release tag for https://api.github.com/repos/REAndroid/APKEditor/releases/latest: V1.4.9
+0s - D: Using loader: <class 'fgi.loaders.apk.APKLoader'>
+0s - I: Decoding APK to /tmp/vGpJZnynRlZL...
+0s - D: Running ['java', '-jar', PosixPath('/home/runner/.fgi/apkeditor.jar'), 'd', '-i', PosixPath('Sonolus_1.1.5.apk'), '-o', PosixPath('/tmp/vGpJZnynRlZL')]
+23s - D: Running ['java', '-jar', PosixPath('/home/runner/.fgi/apkeditor.jar'), 'info', '-i', PosixPath('Sonolus_1.1.5.apk'), '-activities']
+23s - I: Looking for SonolusActivity.smali...
+24s - I: Found at /tmp/vGpJZnynRlZL/smali/classes2/com/fosfenes/sonolus/SonolusActivity.smali
+24s - I: Injecting loadLibrary("frida")
+24s - D: <init> is present in entry activity
+24s - D: Using architectures from APK: arm, arm64
+24s - I: Copying arm frida-gadget
+24s - I: Copying arm64 frida-gadget
+24s - D: Copying arm config
+24s - D: Copying arm64 config
+24s - D: Copying libscript.so / arm
+24s - D: Copying libscript.so / arm64
+[fgi_rename] renaming package com.FosFenes.Sonolus -> com.sonolusreverse.app
+[fgi_rename] permission com.FosFenes.Sonolus.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION -> com.sonolusreverse.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+[fgi_rename] authorities com.FosFenes.Sonolus.androidx-startup -> com.sonolusreverse.app.androidx-startup
+[fgi_rename] authorities com.FosFenes.Sonolus.mobileadsinitprovider -> com.sonolusreverse.app.mobileadsinitprovider
+[fgi_rename] authorities com.FosFenes.Sonolus.firebaseinitprovider -> com.sonolusreverse.app.firebaseinitprovider
+[fgi_rename] authorities com.FosFenes.Sonolus.vungle-provider -> com.sonolusreverse.app.vungle-provider
+[fgi_rename] app label set to 'SonolusReverse'
+[fgi_rename] resources/package_1/package.json: package_name com.FosFenes.Sonolus -> com.sonolusreverse.app
+24s - I: Building APK...
+24s - D: Running ['java', '-jar', PosixPath('/home/runner/.fgi/apkeditor.jar'), 'b', '-i', PosixPath('/tmp/vGpJZnynRlZL'), '-o', PosixPath('/tmp/Sonolus_1.1.5.apk-built')]
+56s - I: Zipaligning APK...
+56s - D: Running ['zipalign', '-p', '4', PosixPath('/tmp/Sonolus_1.1.5.apk-built'), PosixPath('/tmp/Sonolus_1.1.5.apk-zipaligned')]
+56s - I: Signing APK...
+56s - D: Running ['apksigner', 'sign', '--ks', PosixPath('/home/runner/.fgi/debug.keystore'), '--ks-pass', 'pass:android', '--ks-key-alias', 'androiddebugkey', PosixPath('/tmp/Sonolus_1.1.5.apk-signed')]
+63s - I: APK is ready at dist/renamed.apk
+exit code: 0

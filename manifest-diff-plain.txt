@@ -1,0 +1,776 @@
+11c11
+<       E: uses-sdk (line=8)
+---
+>       E: uses-sdk (line=3)
+14c14
+<       E: supports-screens (line=12)
+---
+>       E: supports-screens (line=4)
+20c20
+<       E: uses-permission (line=19)
+---
+>       E: uses-permission (line=5)
+22c22
+<       E: uses-permission (line=20)
+---
+>       E: uses-permission (line=6)
+24c24
+<       E: uses-permission (line=21)
+---
+>       E: uses-permission (line=7)
+26c26
+<       E: uses-permission (line=22)
+---
+>       E: uses-permission (line=8)
+28c28
+<       E: uses-permission (line=23)
+---
+>       E: uses-permission (line=9)
+30c30
+<       E: uses-feature (line=25)
+---
+>       E: uses-feature (line=10)
+32c32
+<       E: uses-feature (line=26)
+---
+>       E: uses-feature (line=11)
+35c35
+<       E: uses-feature (line=29)
+---
+>       E: uses-feature (line=12)
+38c38
+<       E: uses-feature (line=32)
+---
+>       E: uses-feature (line=13)
+41c41
+<       E: uses-feature (line=35)
+---
+>       E: uses-feature (line=14)
+44c44
+<       E: uses-feature (line=38)
+---
+>       E: uses-feature (line=15)
+47c47
+<       E: uses-feature (line=41)
+---
+>       E: uses-feature (line=16)
+50,51c50,51
+<       E: queries (line=45)
+<           E: package (line=46)
+---
+>       E: queries (line=17)
+>           E: package (line=18)
+53,54c53,54
+<           E: intent (line=48)
+<               E: action (line=49)
+---
+>           E: intent (line=19)
+>               E: action (line=20)
+56,57c56,57
+<           E: intent (line=51)
+<               E: action (line=52)
+---
+>           E: intent (line=22)
+>               E: action (line=23)
+59,60c59,60
+<           E: intent (line=54)
+<               E: action (line=55)
+---
+>           E: intent (line=25)
+>               E: action (line=26)
+62c62
+<           E: package (line=62)
+---
+>           E: package (line=28)
+64c64
+<           E: package (line=63)
+---
+>           E: package (line=29)
+66c66
+<           E: package (line=64)
+---
+>           E: package (line=30)
+68c68
+<           E: package (line=65)
+---
+>           E: package (line=31)
+70c70
+<           E: package (line=66)
+---
+>           E: package (line=32)
+72c72
+<           E: package (line=67)
+---
+>           E: package (line=33)
+74c74
+<           E: package (line=68)
+---
+>           E: package (line=34)
+76c76
+<           E: package (line=69)
+---
+>           E: package (line=35)
+78,79c78,79
+<           E: intent (line=70)
+<               E: action (line=71)
+---
+>           E: intent (line=36)
+>               E: action (line=37)
+81c81
+<               E: category (line=73)
+---
+>               E: category (line=38)
+83c83
+<               E: data (line=75)
+---
+>               E: data (line=39)
+85,86c85,86
+<           E: intent (line=78)
+<               E: action (line=79)
+---
+>           E: intent (line=41)
+>               E: action (line=42)
+88,89c88,89
+<           E: intent (line=82)
+<               E: action (line=83)
+---
+>           E: intent (line=44)
+>               E: action (line=45)
+91c91
+<               E: data (line=85)
+---
+>               E: data (line=46)
+93,94c93,94
+<           E: intent (line=87)
+<               E: action (line=88)
+---
+>           E: intent (line=48)
+>               E: action (line=49)
+96c96
+<               E: data (line=90)
+---
+>               E: data (line=50)
+98,99c98,99
+<           E: intent (line=92)
+<               E: action (line=93)
+---
+>           E: intent (line=52)
+>               E: action (line=53)
+101c101
+<               E: data (line=95)
+---
+>               E: data (line=54)
+103c103
+<       E: uses-permission (line=99)
+---
+>       E: uses-permission (line=57)
+105c105
+<       E: uses-permission (line=100)
+---
+>       E: uses-permission (line=58)
+107c107
+<       E: uses-permission (line=101)
+---
+>       E: uses-permission (line=59)
+109c109
+<       E: uses-permission (line=102)
+---
+>       E: uses-permission (line=60)
+111c111
+<       E: uses-permission (line=103)
+---
+>       E: uses-permission (line=61)
+113c113
+<       E: uses-permission (line=104)
+---
+>       E: uses-permission (line=62)
+115c115
+<       E: uses-permission (line=105)
+---
+>       E: uses-permission (line=63)
+117c117
+<       E: uses-permission (line=106)
+---
+>       E: uses-permission (line=64)
+119c119
+<       E: uses-permission (line=107)
+---
+>       E: uses-permission (line=65)
+121c121
+<       E: uses-permission (line=108)
+---
+>       E: uses-permission (line=66)
+123c123
+<       E: permission (line=110)
+---
+>       E: permission (line=67)
+126c126
+<       E: uses-permission (line=114)
+---
+>       E: uses-permission (line=68)
+128c128
+<       E: application (line=116)
+---
+>       E: application (line=69)
+139c139
+<           E: meta-data (line=127)
+---
+>           E: meta-data (line=70)
+142c142
+<           E: meta-data (line=130)
+---
+>           E: meta-data (line=71)
+145c145
+<           E: meta-data (line=133)
+---
+>           E: meta-data (line=72)
+148c148
+<           E: meta-data (line=136)
+---
+>           E: meta-data (line=73)
+151c151
+<           E: meta-data (line=139)
+---
+>           E: meta-data (line=74)
+154c154
+<           E: meta-data (line=142)
+---
+>           E: meta-data (line=75)
+157c157
+<           E: meta-data (line=145)
+---
+>           E: meta-data (line=76)
+160c160
+<           E: meta-data (line=148)
+---
+>           E: meta-data (line=77)
+163c163
+<           E: meta-data (line=151)
+---
+>           E: meta-data (line=78)
+166c166
+<           E: activity (line=155)
+---
+>           E: activity (line=79)
+175,176c175,176
+<               E: intent-filter (line=164)
+<                   E: category (line=165)
+---
+>               E: intent-filter (line=80)
+>                   E: category (line=81)
+178c178
+<                   E: action (line=167)
+---
+>                   E: action (line=82)
+180,181c180,181
+<               E: intent-filter (line=169)
+<                   E: category (line=170)
+---
+>               E: intent-filter (line=84)
+>                   E: category (line=85)
+183c183
+<                   E: category (line=171)
+---
+>                   E: category (line=86)
+185c185
+<                   E: data (line=173)
+---
+>                   E: data (line=87)
+187c187
+<                   E: action (line=175)
+---
+>                   E: action (line=88)
+189c189
+<               E: intent-filter (line=177)
+---
+>               E: intent-filter (line=90)
+191c191
+<                   E: category (line=178)
+---
+>                   E: category (line=91)
+193c193
+<                   E: category (line=179)
+---
+>                   E: category (line=92)
+195c195
+<                   E: data (line=181)
+---
+>                   E: data (line=93)
+197c197
+<                   E: data (line=182)
+---
+>                   E: data (line=94)
+199c199
+<                   E: data (line=183)
+---
+>                   E: data (line=95)
+201c201
+<                   E: action (line=185)
+---
+>                   E: action (line=96)
+203c203
+<               E: meta-data (line=188)
+---
+>               E: meta-data (line=98)
+206c206
+<               E: meta-data (line=191)
+---
+>               E: meta-data (line=99)
+209c209
+<           E: activity (line=195)
+---
+>           E: activity (line=101)
+214c214
+<           E: meta-data (line=201)
+---
+>           E: meta-data (line=102)
+217c217
+<           E: activity (line=205)
+---
+>           E: activity (line=103)
+222c222
+<           E: activity (line=210)
+---
+>           E: activity (line=104)
+227c227
+<           E: activity (line=215)
+---
+>           E: activity (line=105)
+234c234
+<           E: provider (line=223)
+---
+>           E: provider (line=106)
+238c238
+<               E: meta-data (line=227)
+---
+>               E: meta-data (line=107)
+241c241
+<               E: meta-data (line=230)
+---
+>               E: meta-data (line=108)
+244c244
+<               E: meta-data (line=233)
+---
+>               E: meta-data (line=109)
+247c247
+<               E: meta-data (line=236)
+---
+>               E: meta-data (line=110)
+250c250
+<           E: receiver (line=241)
+---
+>           E: receiver (line=112)
+254c254
+<           E: service (line=247)
+---
+>           E: service (line=113)
+258c258
+<           E: service (line=251)
+---
+>           E: service (line=114)
+263c263
+<           E: activity (line=257)
+---
+>           E: activity (line=115)
+267c267
+<           E: activity (line=261)
+---
+>           E: activity (line=116)
+273c273
+<           E: provider (line=268)
+---
+>           E: provider (line=117)
+278c278
+<           E: service (line=274)
+---
+>           E: service (line=118)
+282c282
+<           E: activity (line=279)
+---
+>           E: activity (line=119)
+286c286
+<           E: activity (line=283)
+---
+>           E: activity (line=120)
+293c293
+<           E: meta-data (line=291)
+---
+>           E: meta-data (line=121)
+296c296
+<           E: meta-data (line=294)
+---
+>           E: meta-data (line=122)
+299c299
+<           E: service (line=298)
+---
+>           E: service (line=123)
+303c303
+<               E: meta-data (line=302)
+---
+>               E: meta-data (line=124)
+306c306
+<               E: meta-data (line=305)
+---
+>               E: meta-data (line=125)
+309c309
+<               E: meta-data (line=308)
+---
+>               E: meta-data (line=126)
+312c312
+<           E: provider (line=313)
+---
+>           E: provider (line=128)
+318c318
+<           E: service (line=320)
+---
+>           E: service (line=129)
+323c323
+<           E: service (line=325)
+---
+>           E: service (line=130)
+329c329
+<           E: service (line=331)
+---
+>           E: service (line=131)
+334c334
+<           E: receiver (line=337)
+---
+>           E: receiver (line=132)
+339c339
+<           E: receiver (line=342)
+---
+>           E: receiver (line=133)
+344,345c344,345
+<               E: intent-filter (line=347)
+<                   E: action (line=348)
+---
+>               E: intent-filter (line=134)
+>                   E: action (line=135)
+347c347
+<                   E: action (line=349)
+---
+>                   E: action (line=136)
+349c349
+<           E: receiver (line=352)
+---
+>           E: receiver (line=139)
+354,355c354,355
+<               E: intent-filter (line=357)
+<                   E: action (line=358)
+---
+>               E: intent-filter (line=140)
+>                   E: action (line=141)
+357c357
+<                   E: action (line=359)
+---
+>                   E: action (line=142)
+359c359
+<           E: receiver (line=362)
+---
+>           E: receiver (line=145)
+364,365c364,365
+<               E: intent-filter (line=367)
+<                   E: action (line=368)
+---
+>               E: intent-filter (line=146)
+>                   E: action (line=147)
+367c367
+<                   E: action (line=369)
+---
+>                   E: action (line=148)
+369c369
+<           E: receiver (line=372)
+---
+>           E: receiver (line=151)
+374,375c374,375
+<               E: intent-filter (line=377)
+<                   E: action (line=378)
+---
+>               E: intent-filter (line=152)
+>                   E: action (line=153)
+377c377
+<           E: receiver (line=381)
+---
+>           E: receiver (line=156)
+382,383c382,383
+<               E: intent-filter (line=386)
+<                   E: action (line=387)
+---
+>               E: intent-filter (line=157)
+>                   E: action (line=158)
+385c385
+<                   E: action (line=388)
+---
+>                   E: action (line=159)
+387c387
+<                   E: action (line=389)
+---
+>                   E: action (line=160)
+389c389
+<           E: receiver (line=392)
+---
+>           E: receiver (line=163)
+394,395c394,395
+<               E: intent-filter (line=397)
+<                   E: action (line=398)
+---
+>               E: intent-filter (line=164)
+>                   E: action (line=165)
+397c397
+<           E: receiver (line=401)
+---
+>           E: receiver (line=168)
+403,404c403,404
+<               E: intent-filter (line=407)
+<                   E: action (line=408)
+---
+>               E: intent-filter (line=169)
+>                   E: action (line=170)
+406c406
+<           E: activity (line=412)
+---
+>           E: activity (line=173)
+412c412
+<           E: provider (line=419)
+---
+>           E: provider (line=174)
+417c417
+<           E: uses-library (line=425)
+---
+>           E: uses-library (line=175)
+420c420
+<           E: uses-library (line=428)
+---
+>           E: uses-library (line=176)
+423c423
+<           E: meta-data (line=432)
+---
+>           E: meta-data (line=177)
+426c426
+<           E: activity (line=435)
+---
+>           E: activity (line=178)
+431c431
+<               E: property (line=440)
+---
+>               E: property (line=179)
+434c434
+<           E: activity (line=444)
+---
+>           E: activity (line=181)
+440c440
+<               E: property (line=450)
+---
+>               E: property (line=182)
+443c443
+<           E: activity (line=454)
+---
+>           E: activity (line=184)
+449c449
+<               E: property (line=460)
+---
+>               E: property (line=185)
+452c452
+<           E: activity (line=464)
+---
+>           E: activity (line=187)
+458c458
+<               E: property (line=470)
+---
+>               E: property (line=188)
+461c461
+<           E: activity (line=474)
+---
+>           E: activity (line=190)
+467c467
+<               E: property (line=480)
+---
+>               E: property (line=191)
+470c470
+<           E: activity (line=484)
+---
+>           E: activity (line=193)
+476c476
+<               E: property (line=490)
+---
+>               E: property (line=194)
+479c479
+<           E: activity (line=494)
+---
+>           E: activity (line=196)
+485c485
+<               E: property (line=500)
+---
+>               E: property (line=197)
+488c488
+<           E: activity (line=504)
+---
+>           E: activity (line=199)
+493c493
+<               E: property (line=509)
+---
+>               E: property (line=200)
+496c496
+<           E: activity (line=513)
+---
+>           E: activity (line=202)
+501c501
+<               E: property (line=518)
+---
+>               E: property (line=203)
+504c504
+<           E: activity (line=522)
+---
+>           E: activity (line=205)
+510c510
+<               E: property (line=528)
+---
+>               E: property (line=206)
+513c513
+<           E: activity (line=532)
+---
+>           E: activity (line=208)
+519c519
+<               E: property (line=538)
+---
+>               E: property (line=209)
+522c522
+<           E: activity (line=542)
+---
+>           E: activity (line=211)
+528c528
+<               E: property (line=548)
+---
+>               E: property (line=212)
+531c531
+<           E: activity (line=552)
+---
+>           E: activity (line=214)
+536c536
+<               E: property (line=557)
+---
+>               E: property (line=215)
+539c539
+<           E: activity (line=561)
+---
+>           E: activity (line=217)
+544c544
+<               E: property (line=566)
+---
+>               E: property (line=218)
+547c547
+<           E: activity (line=570)
+---
+>           E: activity (line=220)
+553c553
+<               E: property (line=576)
+---
+>               E: property (line=221)
+556c556
+<           E: activity (line=580)
+---
+>           E: activity (line=223)
+562c562
+<               E: property (line=586)
+---
+>               E: property (line=224)
+565c565
+<           E: activity (line=590)
+---
+>           E: activity (line=226)
+571c571
+<               E: property (line=596)
+---
+>               E: property (line=227)
+574c574
+<           E: activity (line=600)
+---
+>           E: activity (line=229)
+580c580
+<               E: property (line=606)
+---
+>               E: property (line=230)
+583c583
+<           E: activity (line=610)
+---
+>           E: activity (line=232)
+590c590
+<           E: uses-library (line=619)
+---
+>           E: uses-library (line=233)
+593c593
+<           E: uses-library (line=622)
+---
+>           E: uses-library (line=234)
+596c596
+<           E: meta-data (line=626)
+---
+>           E: meta-data (line=235)
+599c599
+<           E: uses-library (line=630)
+---
+>           E: uses-library (line=236)
+602c602
+<           E: meta-data (line=634)
+---
+>           E: meta-data (line=237)
+605c605
+<           E: meta-data (line=637)
+---
+>           E: meta-data (line=238)
+608c608
+<           E: receiver (line=641)
+---
+>           E: receiver (line=239)
+614,615c614,615
+<               E: intent-filter (line=647)
+<                   E: action (line=648)
+---
+>               E: intent-filter (line=240)
+>                   E: action (line=241)
+617,618c617,618
+<               E: intent-filter (line=650)
+<                   E: action (line=651)
+---
+>               E: intent-filter (line=243)
+>                   E: action (line=244)
+620,621c620,621
+<               E: intent-filter (line=653)
+<                   E: action (line=654)
+---
+>               E: intent-filter (line=246)
+>                   E: action (line=247)
+623,624c623,624
+<               E: intent-filter (line=656)
+<                   E: action (line=657)
+---
+>               E: intent-filter (line=249)
+>                   E: action (line=250)
+626c626
+<           E: service (line=661)
+---
+>           E: service (line=253)
+629c629
+<               E: meta-data (line=664)
+---
+>               E: meta-data (line=254)
+632c632
+<           E: service (line=668)
+---
+>           E: service (line=256)
+636c636
+<           E: receiver (line=674)
+---
+>           E: receiver (line=257)
+639c639
+<           E: service (line=678)
+---
+>           E: service (line=258)
+643c643
+<           E: meta-data (line=0)
+---
+>           E: meta-data (line=259)
+646c646
+<           E: meta-data (line=0)
+---
+>           E: meta-data (line=260)

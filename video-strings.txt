@@ -1,0 +1,212 @@
+== video-related strings in the original APK ==
+-- classes.dex (player classes)
+*Landroid/media/MediaPlayer$OnInfoListener;
++Landroid/media/MediaPlayer$OnErrorListener;
+.Landroid/media/MediaPlayer$OnPreparedListener;
+0Landroid/media/MediaPlayer$OnCompletionListener;
+2Landroid/media/MediaPlayer$OnSeekCompleteListener;
+5Landroid/media/MediaPlayer$OnBufferingUpdateListener;
+6Landroid/media/MediaPlayer$OnVideoSizeChangedListener;
+;[video] MediaPlayerProxy#start  error: getCurrentPosition :
+Landroid/media/MediaPlayer;
+SSMediaPlayerWrapper
+videoview:
+-- classes2.dex (player classes)
+	videoView
+bannerGetVideoView
+break;case 'volumeChange':b=p(d);c=b.next().value;b=b.next().value;Y(a.g,b,'volumeChange',{mediaPlayerVolume:c});break;case 'playerStateChange':b=p(d);c=b.next().value;b=b.next().value;Y(a.g,b,'playerStateChange',{state:c});break;case 'adUserInteraction':b=p(d);c=b.next().value;b=b.next().value;Y(a.g,b,'adUserInteraction',{interactionType:c});break;case 'setClientInfo':var e=p(d);b=e.next().value;d=e.next().value;var f=e.next().value;e=e.next().value;a=a.g.setClientInfo(e,b,d,f);c(a);break;case 'injectVerificationScriptResources':b=
+c,!1);break;case 'impressionOccurred':c=p(d).next().value;Y(a.g,c,'impression');break;case 'loaded':b=p(d);c=b.next().value;b=b.next().value;c?(d={skippable:c.isSkippable,autoPlay:c.isAutoPlay,position:c.position},c.isSkippable&&(d.skipOffset=c.skipOffset),Y(a.g,b,'loaded',d)):Y(a.g,b,'loaded');break;case 'start':d=p(d);c=d.next().value;b=d.next().value;d=d.next().value;Y(a.g,d,'start',{duration:c,mediaPlayerVolume:b});break;case 'firstQuartile':c=p(d).next().value;Y(a.g,c,'firstQuartile');break;
+function kb(a,b,c,d){'start'!==b&&'volumeChange'!==b||null!=(d&&d.deviceVolume)||(d.deviceVolume=a.g.D);if(d&&('start'===b||'volumeChange'===b)){var e=d.videoPlayerVolume,f=d.mediaPlayerVolume;null!=e?(Object.assign(d,{mediaPlayerVolume:e}),a.g.J=e):null!=f&&(Object.assign(d,{videoPlayerVolume:f}),a.g.J=f)}Wa(a,N(a,b,c,d))}
+getExpressVideoView
+getVideoView
+m.ea=function(a,b,c){this.R(a,b,c)};m.R=function(a,b,c){R(a,z)&&(void 0===b||O(b))&&(c=V(this.g.g,c),nb(c.h,'native')&&('loaded'==a?jb(c.h,'native',b):kb(c.h,a,'native',b)))};m.Y=function(a,b){b=V(this.g.g,b);'none'===b.h.g.l||'number'!==typeof a||isNaN(a)||(b.g.D=a,a=b.o,b=a.g.J,null!=b&&kb(a.h,'volumeChange','native',{mediaPlayerVolume:b,deviceVolume:a.g.D}))};m.fa=function(a){if(a&&O(a)&&P(a.timestamp)){var b=La(),c=(b.g||{}).timestamp;if(!c||c<a.timestamp)b.g=a}};Z.prototype.startSession=Z.prototype.$;
+mediaPlayerVolume
+setBackupVideoView
+-- classes3.dex (player classes)
+ AdMediaPlayerView size changed: 
+ AdMediaPlayerView.reportMetadata
+ NativeAssetsLoader.loadVideoView
+ SimpleExoPlayerAdapter finalize 
+!AdMediaPlayerView surface changed
+!AdMediaPlayerView surface created
+!ExoPlayer:AudioTrackReleaseThread
+!ExoPlayer:MediaCodecAsyncAdapter:
+!VideoStreamExoPlayerCache.onError
+!VideoStreamExoPlayerCache.preload
+!android.media.mediaplayer.dropped
+"AdMediaPlayerView init MediaPlayer
+"SimpleExoPlayerAdapter initialize 
+#AdMediaPlayerView surface destroyed
+#ExoPlayer:MediaCodecQueueingThread:
+$AdMediaPlayerView MediaPlayer info: 
+$Failed to initialize MediaPlayer at 
+%AdMediaPlayerView MediaPlayer error: 
+%AdMediaPlayerView nudging MediaPlayer
+%AdMediaPlayerView stream dimensions: 
+-- classes4.dex (player classes)
+(getMediaPlayerFactory$vungle_ads_release
+(setMediaPlayerFactory$vungle_ads_release
++Landroid/media/MediaPlayer$OnErrorListener;
+.Landroid/media/MediaPlayer$OnPreparedListener;
+0Landroid/media/MediaPlayer$OnCompletionListener;
+4getMediaPlayerFactory$vungle_ads_release$annotations
+6Landroid/media/MediaPlayer$OnVideoSizeChangedListener;
+Failed to release MediaPlayer
+Failed to stop MediaPlayer
+Landroid/media/MediaPlayer;
+adVideoView
+getVideoView
+getVideoView$annotations
+setVideoView
+-- global-metadata.dat
+  'Enable Background Resolution'
+!Sonolus.Configurations|Background
+"{2}" Avatar Background
+"{3}" BannerPfPgenCounterPhiPhonePhysicsScene(Index: {0}, Version: {1})PiPickFilesPickMediaPicture-in-Picture ads are only supported on the Next-Gen Google Mobile Ads Android SDK.PicturesPinPinnedPixel Perfect Background PassPixel Range SettingsPixel ValidationPixel Validation ModePlaceholderPlaceholder Placement of judgment error.Planes array must be of length 6.Platform does not support required encoding: Platform: {0}PlayPlay DataPlay.Texture2DPlayAssetDelivery AssetPackManager API is not available! Make sure your gradle project includes "com.google.android.play:asset-delivery" dependency.PlayModeStateChangedWithArgPlayerPlayer BlockedPlayer ReportedPlayer UnblockedPlayer has no camera associated with it. Cannot set up split-screen. Point PlayerInput.camera to camera for player.Player index #{0} is already taken by player {1}Player name.PlayerInput.onActionTriggeredPlayersPlayers.Texture2DPlayingPlaying...PlaylistPlaylist "{0}" is not compatible with current Sonolus version.
+$\Assets\Configurations\Background.cs
+&UnityEngine.Rendering|ICloudBackground
+&backgroundThumbnail
+)Sonolus.Runtimes.Systems|BackgroundSystem
+, , A = , AboutMe = , Accuracy = , AccuracyScore = , Actions = , Address = , Advanced = , AllowOtherServers = , Alpha = , ArcadeScore = , Archetype = , Archetypes = , Args = , Artists = , Audio = , Author = , AuthorUser = , AutoExit = , Avatar = , AvatarBackground = , AvatarBackgroundColor = , AvatarBackgroundType = , AvatarForegroundColor = , AvatarForegroundType = , AvatarType = , Background = , BackgroundAltFirst = , BackgroundAltSecond = , Backgrounds = , BadgeCount = , Banner = , BannerHash = , BannerType = , Bgm = , Blur = , Buckets = , BundleEndAt = , BundleGemPrice = , BundleStartAt = , BundleVipDayCount = , ButtonDisabled = , ButtonHighlighted = , ButtonNormal = , ButtonPressed = , Buttons = , CanQuickSubmit = , CanUpdate = , Category = , Client = , Color = , Combo = , ComboAnimation = , ComboVisibility = , Comments = , CompletedCount = , Configuration = , Content = , Cosr1 = , Cosr2 = , Cosr3 = , Cosr4 = , Cosr5 = , Cosr6 = , Cosr7 = , Cosr8 = , Count = , Cover = , Creates = , Culture=, Cursor = , Data = , DayCount = , Def = , Description = , DespawnTime = , Disabled = , Duration = , ETag = , Ease = , Effect = , Effects = , Enabled = , EndTime = , Engine = , Engines = , Entities = , EntityDataLength = , EntityMemoryLength = , EntitySharedMemoryLength = , Expiration = , Exports = , FallbackId = , Favorites = , Filename = , Files = , Fit = , FromIndex = , FullName = , Func = , GemCount = , GemPrice = , GemProducts = , Get = , GetBgm = , GetPreview = , GetSrl = , Good = , Great = , Groups = , H = , H: , Handle = , HasCommunity = , HasInput = , Hash = , Hashes = , Height = , Help = , Highlighted = , Icon = , Icons = , Id = , Image = , Imports = , Index = , IndexA = , IndexB = , Indexes = , InfoType = , InitialOffset = , Initialize = , InputOffset = , Inputs = , Instruction = , Interpolation = , IsBundleAvailable = , IsCompatible = , IsCompleted = , IsExpired = , IsNegative   = , IsSingleAvailable = , IsSuggestionsLocked = , Item = , ItemName = , Items = , Judgment = , JudgmentAnimation = , JudgmentErrorMin = , JudgmentErrorPlacement = , JudgmentErrorStyle = , JudgmentVisibility = , Key = , Keys = , LastModified = , LastWriteTime = , Layout = , Lead = , Leaderboards = , Level = , LevelOptions = , Levels = , Limit = , Location=, LoopIds = , MainBackground = , MainBackgroundAltFirst = , MainBackgroundAltSecond = , MainSuccess = , MainSurface = , MainWarning = , Mask = , Master = , MasterUser = , Max = , MaxHeight = , MaxLength = , MaxSize = , MaxWidth = , MenuVisibility = , Message = , Min = , MinHeight = , Minor = , Miss = , MultiplayerBanner = , Name = , NameChangeCount = , NameChangeProducts = , Names = , NativeTime = , Navigate = , Nodes = , OptionNames = , OptionValues = , Options = , Order = , Overlays = , PageCount = , ParsedAvatarBackgroundColor = , ParsedAvatarForegroundColor = , Particle = , Particles = , Patch = , Perfect = , Placeholder = , PlayArea = , PlayData = , Player = , PlayerUser = , Playlists = , Posts = , Preprocess = , Pressed = , Preview = , PreviewData = , Price = , PrimaryMetric = , PrimaryMetricVisibility = , Profile = , ProgressVisibility = , Progresses = , ProviderId=, PublicKeyToken=, PublicKeyToken=null, QuickSearchValues = , R = , R1 = , R2 = , R3 = , R4 = , R5 = , R6 = , R7 = , R8 = , Radius = , Rank = , Rating = , Records = , Ref = , Render = , ReplayFallbackOptionNames = , Replays = , ReportUserOptions = , RequireConfirmation = , Required = , Result = , Results = , Retargetable=Yes, Rom = , Room = , Rotation = , Route = , SL = , SaveTime = , Scale = , ScaleX = , ScaleY = , Scope = , Score = , ScoreboardDescription = , ScoreboardSection = , ScoreboardSections = , Scores = , Search = , SearchValues = , Searches = , SecondaryMetric = , SecondaryMetricVisibility = , Section = , Sections = , Seed = , SelectDef = , SerializedValues = , Session = , Shortcuts = , ShouldNavigateCommentsToPage = , ShouldNavigateToItem = , ShouldRemoveItem = , ShouldSpawn = , ShouldUpdateComments = , ShouldUpdateCommunity = , ShouldUpdateInfo = , ShouldUpdateItem = , ShowPullToRefresh = , ShowQuickScroll = , Signature = , SingleGemPrice = , SingleStartAt = , Sinr1 = , Sinr2 = , Sinr3 = , Sinr4 = , Sinr5 = , Sinr6 = , Sinr7 = , Sinr8 = , Skin = , Skins = , SliderDef = , Source = , Sources = , SpawnOrder = , SpawnTime = , Sprites = , Standard = , Start = , StartTime = , State = , Status = , Step = , Streams = , Subtitle = , Success = , SuggestionB = , Suggestions = , T = , Tags = , Terminate = , TextDisabled = , TextNormal = , Texture = , Themes = , Thumbnail = , Time = , Title = , To = , ToIndex = , Token = , TopComments = , TotalCount = , Touch = , Touches = , Transform = , TutorialData = , TutorialInstructionVisibility = , TutorialNavigationVisibility = , Type = , UI = , UI will not render properly, Unhook = , Unit = , UnityEngine, UnityEngine., Update = , UpdateParallel = , UpdateSequential = , UpdateSpawn = , Url = , UseBackground = , UseEffect = , UseParticle = , UseSkin = , UserInfo = , UserProfile = , UserStatuses = , Users = , Uwr = , Validation = , Value = , Values = , Verifier = , Version = , Version=, VipEndAt = , VipProducts = , W = , Warning = , WatchData = , Widget = , Widgets = , X = , X1 = , X2 = , X3 = , X4 = , Y = , Y1 = , Y2 = , Y3 = , Y4 = , blue: , but the base camera: , do not match, green: , message = , name = , unitType = , valueType = , while , {0},{0}={1}-- - #- / +- Pass Culling Disabled -
+,\Assets\Runtimes\Systems\BackgroundSystem.cs
+-#-# $-# %-#$-#%-$ #-$#-% #-%#----- End of inner exception stack trace ------ End of stack trace from previous location where exception was thrown ----------------------------------- !-#$%&-()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[-]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~------BEGIN CERTIFICATE----------BEGIN {0}----------END {0}--------> --alternative-background--burst-disable-compilation--burst-force-sync-compilation--content-width-menu--depth---drag-hover--dragging--empty--error--first--has-icon--has-title--horizontal--info--inner-input-field-component--inspector--left--mid--mixed-value--movable--moving--multi-line--multiline--no-label--no-text--placeholder--right--scroll--scroll-view--selected--single-line--sortable--sorted-ascending--sorted-descending--standalone--two-lines--unity-cursor-color--unity-image--unity-image-size--unity-image-tint-color--unity-item-height--unity-linked-vea-in-template--unity-metrics-single_line-height--unity-property-field-label-base-min-width--unity-property-field-label-extra-padding--unity-property-field-label-width-ratio--unity-selection-color--unity-tooltip--unity-tree-view-indent--unity-user-data--vertical--vertical-horizontal--warning--with-border--with-dragger--with-footer--with-header--with-icon--with-icon-only-._~-/0;A[_`a{
+-Infinity-_.!~*'()-bar-buildsrc-container-handle-image-inf-infinity-item-label-native--render-graph-reuse-tests-underline-unity-background-image-tint-color-unity-background-scale-mode-unity-editor-text-rendering-mode-unity-font-unity-font-definition-unity-font-style-unity-overflow-clip-box-unity-paragraph-spacing-unity-slice-bottom-unity-slice-left-unity-slice-right-unity-slice-scale-unity-slice-top-unity-slice-type-unity-text-align-unity-text-generator-unity-text-outline-unity-text-outline-color-unity-text-outline-width-unity-text-overflow-position-ver-y -i "{0}" -codec:a libmp3lame -b:a {1}k "{2}"-y -i "{0}" -f s16le -acodec pcm_s16le -ac 2 -ar {1} "{2}".. . '/"[]()	
+.Sonolus.Routes.Server.Cards|BackgroundItemCard
+.UnityEngine.VideoModule
+.backgroundConfiguration
+/Sonolus.I18n+ClientsI18n+ScpI18n|BackgroundI18n
+/Sonolus.Routes.Server.Infos|BackgroundInfoRoute
+/Sonolus.Routes.Server.Lists|BackgroundListRoute
+/Sonolus.Runtimes.Systems.BackgroundSystem|State
+1\Assets\Routes\Server\Cards\BackgroundItemCard.cs
+2Sonolus.Internationalization|IClientBackgroundI18n
+2Sonolus.Routes.Server.Headers|BackgroundItemHeader
+2\Assets\Routes\Server\Infos\BackgroundInfoRoute.cs
+2\Assets\Routes\Server\Lists\BackgroundListRoute.cs
+4Sonolus.Routes.Server.Details|BackgroundDetailsRoute
+4Sonolus.Routes.Server.Thumbnails|BackgroundThumbnail
+4Sonolus.Runtimes.Level.Play.Systems|BackgroundSystem
+5Sonolus.I18n+RoutesI18n+EditColorsI18n|BackgroundI18n
+5Sonolus.Runtimes.Level.Watch.Systems|BackgroundSystem
+5\Assets\Internationalization\IClientBackgroundI18n.cs
+5\Assets\Routes\Server\Headers\BackgroundItemHeader.cs
+6Sonolus.I18n+ClientsI18n+CollectionI18n|BackgroundI18n
+7Sonolus.Runtimes.Background.Preview.Routes|PreviewRoute
+7Sonolus.Runtimes.Level.Preview.Systems|BackgroundSystem
+7\Assets\Routes\Server\Details\BackgroundDetailsRoute.cs
+7\Assets\Routes\Server\Thumbnails\BackgroundThumbnail.cs
+7\Assets\Runtimes\Level\Play\Systems\BackgroundSystem.cs
+8Sonolus.I18n+ClientsI18n+CustomServerI18n|BackgroundI18n
+8Sonolus.I18n+ClientsI18n+ScpI18n+BackgroundI18n|DataI18n
+8Sonolus.I18n+ClientsI18n+ScpI18n+BackgroundI18n|InfoI18n
+8Sonolus.I18n+ClientsI18n+ScpI18n+BackgroundI18n|ListI18n
+8Sonolus.Routes.Server.Resources|BackgroundResourcesRoute
+8UnityEngine.InputSystem.LowLevel|QueryCanRunInBackground
+8\Assets\Runtimes\Level\Watch\Systems\BackgroundSystem.cs
+9Sonolus.I18n+ClientsI18n+ScpI18n+BackgroundI18n|ImageI18n
+9Sonolus.Routes.Server.Infos.Creates|BackgroundCreateRoute
+9Sonolus.Runtimes.Engine.Tutorial.Systems|BackgroundSystem
+:Runtime/Video/MoviePlayback.h
+:Sonolus.Runtimes.Systems.BackgroundSystem|VertexBufferData
+:UnityEngine.Rendering.Universal|PixelPerfectBackgroundPass
+:\Assets\Runtimes\Background\Preview\Routes\PreviewRoute.cs
+:\Assets\Runtimes\Level\Preview\Systems\BackgroundSystem.cs
+;Sonolus.I18n+ClientsI18n+ScpI18n+BackgroundI18n|DetailsI18n
+;Sonolus.I18n+RoutesI18n+ServerI18n+InfosI18n|BackgroundI18n
+;Sonolus.I18n+RoutesI18n+ServerI18n+ListsI18n|BackgroundI18n
+;\Assets\Routes\Server\Resources\BackgroundResourcesRoute.cs
+<AvatarBackground>k__BackingField
+<AvatarBackgroundColor>k__BackingField
+<AvatarBackgroundType>k__BackingField
+<Background>k__BackingField
+<BackgroundAltFirst>k__BackingField
+<BackgroundAltSecond>k__BackingField
+<BackgroundClient>k__BackingField
+<BackgroundColor>k__BackingField
+<BackgroundConfigurationRef>k__BackingField
+<BackgroundDataRef>k__BackingField
+<BackgroundImageRef>k__BackingField
+<BackgroundPlaceholderRef>k__BackingField
+<BackgroundRef>k__BackingField
+<BackgroundSystem>k__BackingField
+<BackgroundThumbnailRef>k__BackingField
+<BackgroundUV>k__BackingField
+<Backgrounds>k__BackingField
+<BlockBackground>k__BackingField
+<CompileBackgroundPosition>g__SwapKeyword|16_0
+<IsRuntimeBackgroundWritable>k__BackingField
+<MainBackground>k__BackingField
+<MainBackgroundAltFirst>k__BackingField
+<MainBackgroundAltSecond>k__BackingField
+<RuntimeBackground>k__BackingField
+<Sonolus.I18n+RoutesI18n+SelectsI18n+ToUseI18n|BackgroundI18n
+<Sonolus.I18n+RoutesI18n+ServerI18n+SaversI18n|BackgroundI18n
+<Sonolus.Runtimes.Background.Preview|BackgroundPreviewRuntime
+<TransformBackground>d__24
+<UseBackground>k__BackingField
+<\Assets\Routes\Server\Infos\Creates\BackgroundCreateRoute.cs
+<\Assets\Runtimes\Engine\Tutorial\Systems\BackgroundSystem.cs
+<background>5__3
+<backgrounds>5__12
+=Sonolus.I18n+ClientsI18n+ContentI18n+ThemeI18n|BackgroundI18n
+=Sonolus.I18n+ClientsI18n+ScpI18n+BackgroundI18n|ThumbnailI18n
+=Sonolus.I18n+RoutesI18n+ServerI18n+DetailsI18n|BackgroundI18n
+>Sonolus.I18n+RoutesI18n+ServerI18n+CreatorsI18n|BackgroundI18n
+>Sonolus.I18n+RoutesI18n+ServerI18n+UpdatersI18n|BackgroundI18n
+?Sonolus.I18n+ClientsI18n+CollectionI18n+BackgroundI18n|DataI18n
+?Sonolus.I18n+ClientsI18n+CollectionI18n+BackgroundI18n|InfoI18n
+?Sonolus.I18n+ClientsI18n+CollectionI18n+BackgroundI18n|ListI18n
+?Sonolus.I18n+RoutesI18n+SelectsI18n+ToCreateI18n|BackgroundI18n
+?Sonolus.I18n+RoutesI18n+ServerI18n+ResourcesI18n|BackgroundI18n
+?Sonolus.I18n+RoutesI18n+ServerI18n+SaveInfosI18n|BackgroundI18n
+?Sonolus.Routes.Server.Details.Background|BackgroundPreviewRoute
+?\Assets\Runtimes\Background\Preview\BackgroundPreviewRuntime.cs
+@GetPlayerSettingsRunInBackground
+@Sonolus.I18n+ClientsI18n+CollectionI18n+BackgroundI18n|ImageI18n
+ASonolus.I18n+ClientsI18n+CustomServerI18n+BackgroundI18n|DataI18n
+ASonolus.I18n+ClientsI18n+CustomServerI18n+BackgroundI18n|InfoI18n
+ASonolus.I18n+ClientsI18n+CustomServerI18n+BackgroundI18n|ListI18n
+ASonolus.I18n+ClientsI18n+ScpI18n+BackgroundI18n|CompatibilityI18n
+ASonolus.I18n+ClientsI18n+ScpI18n+BackgroundI18n|ConfigurationI18n
+ASonolus.I18n+RoutesI18n+ServerI18n+CreateInfosI18n|BackgroundI18n
+ASonolus.Routes.Server.Configurations|BackgroundConfigurationRoute
+AdjustBackgroundSizeForBorders
+AlternatingRowBackground
+ApplyBackgroundPosition
+ApplyStyleBackgroundSize
+ApplyUnityBackgroundScaleMode
+AvatarBackground
+AvatarBackgroundColor
+AvatarBackgroundI18n
+AvatarBackgroundType
+BRuntime/Video/BaseWebCamTexture.h
+BSonolus.I18n+ClientsI18n+CollectionI18n+BackgroundI18n|DetailsI18n
+BSonolus.I18n+ClientsI18n+CustomServerI18n+BackgroundI18n|ImageI18n
+B\Assets\Routes\Server\Details\Background\BackgroundPreviewRoute.cs
+Background
+BackgroundAlpha
+BackgroundAltFirst
+BackgroundAltSecond
+BackgroundBehavior
+BackgroundClient
+BackgroundColor
+BackgroundColorI18n
+BackgroundColorProperty
+BackgroundConfiguration
+BackgroundConfigurationRef
+BackgroundConfigurationRoute
+BackgroundCreateRoute
+BackgroundData
+BackgroundDataRef
+BackgroundDetailsRoute
+BackgroundFit
+BackgroundFitUtils
+BackgroundI18n
+BackgroundImage
+BackgroundImageMaterial
+BackgroundImageProperty
+BackgroundImageRef
+BackgroundInfoRoute
+BackgroundItem
+BackgroundItemCard
+sort: write failed: 'standard output': Broken pipe
