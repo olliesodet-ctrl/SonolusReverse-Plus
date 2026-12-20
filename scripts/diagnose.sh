@@ -2,9 +2,11 @@
 # Builds a report comparing the original Sonolus APK with the patched ones.
 # Usage: diagnose.sh ORIGINAL.apk PLAIN_PATCHED.apk RENAMED_PATCHED.apk OUT_DIR
 set -u
-ORIG="$1"; PLAIN="$2"; RENAMED="$3"; OUT="$4"
-AAPT2="$ANDROID_HOME/build-tools/34.0.0/aapt2"
+OUT="$4"
 mkdir -p "$OUT"
+OUT="$(realpath "$OUT")"
+ORIG="$(realpath "$1")"; PLAIN="$(realpath -m "$2")"; RENAMED="$(realpath -m "$3")"
+AAPT2="$ANDROID_HOME/build-tools/34.0.0/aapt2"
 
 for pair in "original:$ORIG" "plain:$PLAIN" "renamed:$RENAMED"; do
   name="${pair%%:*}"; apk="${pair#*:}"

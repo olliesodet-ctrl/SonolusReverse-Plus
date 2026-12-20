@@ -61,22 +61,35 @@ jobs:
       - name: Download Sonolus APK
         run: wget https://download.sonolus.com/Sonolus_${{ env.SONOLUS_VERSION }}.apk
 
+      - name: Environment info
+        run: |
+          mkdir -p report dist
+          {
+            echo "pwd: $(pwd)"; ls -la; echo "--- dist"; ls -la dist
+            echo "--- which"; which fgi python python3 java zipalign apksigner || true
+            echo "--- fgi --help"; fgi --help 2>&1 | head -5
+          } > report/env.txt 2>&1
+
       - name: Patch APK (plain, like the first release)
         continue-on-error: true
-        run: fgi -i Sonolus_${{ env.SONOLUS_VERSION }}.apk -t script -l dist/agent.js -o plain.apk
+        run: |
+          mkdir -p report dist
+          fgi -v -i Sonolus_${{ env.SONOLUS_VERSION }}.apk -t script -l dist/agent.js -o dist/plain.apk > report/fgi-plain.log 2>&1
+          echo "exit code: $?" >> report/fgi-plain.log
 
       - name: Patch APK (renamed package)
         continue-on-error: true
         env:
           NEW_PACKAGE: com.sonolusreverse.app
           NEW_LABEL: SonolusReverse
-        run: python scripts/fgi_rename.py -i Sonolus_${{ env.SONOLUS_VERSION }}.apk -t script -l dist/agent.js -o renamed.apk 2>&1 | tee rename-log.txt
+        run: |
+          mkdir -p report dist
+          python scripts/fgi_rename.py -v -i Sonolus_${{ env.SONOLUS_VERSION }}.apk -t script -l dist/agent.js -o dist/renamed.apk > report/fgi-renamed.log 2>&1
+          echo "exit code: $?" >> report/fgi-renamed.log
 
       - name: Build report
         if: always()
-        run: |
-          bash scripts/diagnose.sh Sonolus_${{ env.SONOLUS_VERSION }}.apk plain.apk renamed.apk report
-          cp rename-log.txt report/ 2>/dev/null || true
+        run: bash scripts/diagnose.sh Sonolus_${{ env.SONOLUS_VERSION }}.apk dist/plain.apk dist/renamed.apk report
 
       - name: Publish report to the diag-report branch
         if: always()
