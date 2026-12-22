@@ -40,6 +40,10 @@
             }
         },
         "video_bg": {
+            "toggle": {
+                "title": "Enable Video Background",
+                "description": "Turn this off to play every level with its normal static background. Your assigned videos are kept and come back when you turn it on again.\n\nTakes effect the next time you start a level."
+            },
             "library": {
                 "title": "Video Background",
                 "description": "Manage playlists and levels with assigned video backgrounds.\n\nCurrent folder: {0}",

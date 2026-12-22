@@ -4,6 +4,7 @@ import type { IVideoDecoder } from "../../engine/video/IVideoDecoder";
 import { UEObject } from "../../engine/wrappers/Object";
 import { Material, Texture, Texture2D, TextureFormat, TextureWrapMode } from "../../engine/wrappers/Texture";
 import { Logger } from "../../utils/Logger";
+import { Config } from "../data/Config";
 import { Platform } from "../../utils/Platform";
 import { type ResolvedVideoBackground, VideoBackgroundData } from "../data/VideoBackgroundData";
 import { VideoBackgroundLibraryRoute } from "../ui/routes/VideoBackgroundLibraryRoute";
@@ -389,6 +390,9 @@ export class VideoBackground {
             if (this._sessions.has(key)) {
                 this.endSession(runtime);
             }
+
+            // Global switch in the SonolusReverse settings: off = keep the normal static background
+            if (!Config.videoBackground) return;
 
             const bgSystem = runtime.method<Il2Cpp.Object>("get_BackgroundSystem", 0).invoke();
             if (bgSystem.isNull()) return;

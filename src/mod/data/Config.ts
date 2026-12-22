@@ -7,12 +7,14 @@ type ConfigRefValue<T> = T extends string ? Il2Cpp.String : T;
 
 interface ConfigData {
     versionCheck: boolean;
+    videoBackground: boolean;
     customBgmPath: string;
     uwuifyLevel: UwuLevel;
 }
 
 const DEFAULT_CONFIG: ConfigData = {
     versionCheck: false,
+    videoBackground: true,
     customBgmPath: "",
     uwuifyLevel: "off"
 };
@@ -23,6 +25,7 @@ export class Config {
     private static _refs = new Map<string, Ref<unknown>>();
 
     static versionCheck: boolean = DEFAULT_CONFIG.versionCheck;
+    static videoBackground: boolean = DEFAULT_CONFIG.videoBackground;
     static customBgmPath: string = DEFAULT_CONFIG.customBgmPath;
     static uwuifyLevel: UwuLevel = DEFAULT_CONFIG.uwuifyLevel;
 
@@ -67,6 +70,7 @@ export class Config {
     /** Applies config values to the current config state */
     private static apply(data: ConfigData): void {
         this.versionCheck = data.versionCheck;
+        this.videoBackground = data.videoBackground;
         this.customBgmPath = data.customBgmPath;
         this.uwuifyLevel = data.uwuifyLevel;
     }
@@ -79,6 +83,7 @@ export class Config {
         const rawData = data as Record<string, unknown>;
         return {
             versionCheck: typeof rawData.versionCheck === "boolean" ? rawData.versionCheck : DEFAULT_CONFIG.versionCheck,
+            videoBackground: typeof rawData.videoBackground === "boolean" ? rawData.videoBackground : DEFAULT_CONFIG.videoBackground,
             customBgmPath: typeof rawData.customBgmPath === "string" ? rawData.customBgmPath : DEFAULT_CONFIG.customBgmPath,
             uwuifyLevel: this.isUwuLevel(rawData.uwuifyLevel) ? rawData.uwuifyLevel : DEFAULT_CONFIG.uwuifyLevel
         };
@@ -109,6 +114,7 @@ export class Config {
     private static get fields(): ConfigData {
         return {
             versionCheck: this.versionCheck,
+            videoBackground: this.videoBackground,
             customBgmPath: this.customBgmPath,
             uwuifyLevel: this.uwuifyLevel
         };
